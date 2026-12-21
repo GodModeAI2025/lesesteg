@@ -1,0 +1,39 @@
+# Lesesteg
+
+**Version 1.0.0** · Persönliche Leseliste und Recherchebibliothek
+
+Entpacke die ZIP-Datei und öffne **index.html** über einen aktuellen Browser. Die HTML-Datei enthält die vollständige Anwendung einschließlich Schriften und Decodern. Du brauchst weder ein Konto noch eine Installation.
+
+## Erste Schritte
+
+1. Ziehe deine Dateien auf die leere Bibliothek oder wähle **Hinzufügen**. Über **Text einfügen** übernimmst du auch Markdown oder HTML. Bei einem Link kannst du nur die Adresse speichern oder ausdrücklich einen Artikel abrufen.
+2. Öffne über die drei Punkte **Bearbeiten**. Trage Autor und Quelle ein und wähle Eingang, Leseliste oder Archiv. Mit einem neuen Namen legst du eine Sammlung an. Mehrere Schlagworte trennst du durch Kommas.
+3. Öffne einen Titel. **Aa** stellt die Schrift, Zeilen und Breite ein. Bei PDF wechselt **Text** in den umbrochenen Lesemodus. Der Kopfhörer öffnet die Vorlesefunktion. Sie liest jeweils die aktuelle Seite oder das Kapitel.
+4. Wähle eine Passage und **Markieren**. Wähle eine der vier Farben und ergänze bei Bedarf eine Notiz. Das Zitatsymbol zeigt deine Fundstellen. Ein Klick springt dorthin, der Stift öffnet die Bearbeitung.
+5. Über **Markierungen → Exportieren** erhältst du Markdown oder JSON. **Als Aufgabe** im Markierungsfenster erstellt nach Bearbeitung eine separate Datei im Format `arbeitsschritte/1`. Sie enthält auch Textstelle, Notiz und Quelle. Für einen stabilen wiederholten Export verwende eine gespeicherte Markierung.
+6. Lade über **Sicherungen** eine Kopie herunter. Beim Einlesen wird die aktive Bibliothek erst nach Prüfung und Bestätigung ersetzt. Vor Änderungen bleiben bis zu drei frühere Stände im Browser. Der Lesestand wird laufend gespeichert. Vor dem Schließen nach dem Scrollen kurz warten.
+
+Kleine Bildschirme haben oben links ein Menü. **⌘ K** oder **Strg K** öffnet die Suche. Pfeiltasten wechseln im Leser die Seite, **Esc** schließt Fenster. **Alt M** öffnet die Markierung zur Auswahl. Alternativ kannst du im Zitatmenü eine genaue **Textstelle suchen** und zum Markieren auswählen.
+
+## Daten und Grenzen
+
+- Der echte Bestand startet leer. Die **Beispielbibliothek** lässt sich getrennt zurücksetzen. Nur die Anzeige- und Stimmeinstellungen gelten für beide Bereiche.
+- Daten bleiben im Browserprofil unter dem jeweiligen Öffnungsort. Der Umgang mit lokalen Dateien hängt vom Browser ab. Ein anderer Browser, ein anderer Port oder ein Verschieben der HTML-Datei können eine andere Bibliothek öffnen. Beim Löschen von Browserdaten, im privaten Modus oder bei Speicherdruck können Daten verloren gehen. Sicherungen liegen im Klartext vor. Sichere sie geschützt und bewahre Originaldateien separat auf.
+- Primärspeicher ist IndexedDB. Bei Ausfall weist die App auf den begrenzten Ausweichspeicher oder den Sitzungsmodus hin. Im Sitzungsmodus vor dem Schließen exportieren. Tababgleich funktioniert nur bei gemeinsamem Speicher. Vor dem Bearbeiten desselben Dokuments in zwei Tabs den Abgleich abwarten. Bei Konflikten den offenen Entwurf kopieren und die neue Fassung öffnen.
+- Eingelesen werden UTF-8-Text, Markdown, HTML, EML, PDF mit Textschicht und freie EPUB-Dateien. Der Import erzeugt eine Lesefassung. Original-HTML, E-Mail-Anhänge, Schriften eines E-Books und interaktive Elemente bleiben außen vor. Bilder als eingebettete PNG-, JPEG-, GIF- oder WebP-Dateien sowie lokale EPUB- und EML-Bilder werden übernommen. Begleitbilder für HTML gemeinsam mit dem Artikel auswählen und per einfachem Dateinamen referenzieren. Externe Bilder werden nie nachgeladen.
+- Der PDF-Viewer zeigt die Originalseite und eine auswählbare Textschicht. Die Textreihenfolge stammt aus der Datei. Bei Spalten, Sonderzeichen, eingebetteten Schriften oder ungewöhnlichen Bildformaten sind Abweichungen möglich. Keine OCR, Passwort- oder DRM-Unterstützung. EPUB mit Verschlüsselungsmanifest wird vorsorglich abgelehnt, auch bei verschleierten Schriften. Die Kapitel folgen der Lesereihenfolge im Buchpaket.
+- Pro Auswahl bis zu 100 Dateien mit zusammen 80 MiB, je Datei 25 MiB, je Begleitbild 3 MiB. EPUB bis zu 2.000 Einträge, 12 MiB je Teil, entpackt insgesamt 48 MiB, höchstens 800 Leseteile. Extrem verdichtete Archive werden abgelehnt. PDF bis 500 Seiten. Bis zu fünf Millionen Zeichen je Text oder gesamtem PDF. Bestand bis 5.000 Titel beziehungsweise rund 158 MiB als JSON, Sicherungsimport bis 160 MiB. Browser können früher an Grenzen stoßen.
+- Die Volltextsuche durchsucht auch Autoren, Quellen, Sammlungen, Schlagworte, Notizen und Zitate. Sie arbeitet in Zeitabschnitten und liefert jeweils bis zu 60 weitere Treffer. Suchergebnisse zu einer Notiz verweisen auf deren Textstelle. Positionsangaben in der Zitatdatei nutzen die Seitennummer ab 1 und Zeichenpositionen ab 0 im gespeicherten Text, das Ende ist exklusiv.
+- Nur ein angeforderter Abruf kontaktiert eine frei erreichbare HTTPS-Quelle. Dabei wird die IP-Adresse sichtbar. Keine Cookies, Weiterleitungen oder offenen Proxys. Bei fehlender CORS-Freigabe verwende eine gespeicherte Datei oder die Zwischenablage. Verwende ausschließlich öffentliche Adressen ohne Zugangsdaten, Anmeldelinks oder vertrauliche Parameter. Eine Plausibilitätsprüfung kann nicht jedes Geheimnis erkennen. Das Öffnen eines Originals oder des privaten GitHub-Projekts führt aus der App heraus.
+- Lokale Stimmen sind voreingestellt. Entscheidend ist die Einstufung des Browsers. Online-Stimmen können Text an Dritte übertragen. Fehlende Stimmen bitte über das Betriebssystem ergänzen. Unter **Hilfe** lässt sich in unterstützten Browsern WebMCP für diesen Tab freigeben. Das Werkzeug `lesesteg_count` teilt nur die Anzahl der Titel nach zusätzlicher Bestätigung. Über **Hilfe → Zugriff beenden** oder beim Neuladen erlischt die Freigabe.
+- Kein Konto, kein Backend, keine gemeinsame Datenbank. Die lokale HTML-Datei bleibt offline nutzbar. Auf einem eigenen HTTPS- oder Loopback-Ursprung kann zusätzlich `sw.js` die Startdatei offline bereithalten. Dafür einen eigenen Unterordner verwenden.
+
+## Herkunft und Prüfung
+
+Die Funktionsauswahl folgt [Wispr Flow, Eintrag 9](https://wisprflow.ai/notetaker/best-productivity-apps-for-entrepreneurs) und der [Produktbeschreibung des Readers](https://docs.readwise.io/reader). Bedienung, Gestaltung, Texte, Beispieldaten, Logo und Landschaftsgrafiken wurden für Lesesteg entwickelt. Das GitHub-Symbol kennzeichnet den Projektlink.
+
+Technische Grundlagen sind die [PDF.js-Beispiele](https://mozilla.github.io/pdf.js/examples/), [EPUB 3.3](https://www.w3.org/TR/epub-33/), [PostalMime](https://github.com/postalsys/postal-mime), [HTMLParser2](https://github.com/fb55/htmlparser2), [Marked](https://marked.js.org/), [Compression Streams](https://developer.mozilla.org/en-US/docs/Web/API/DecompressionStream/DecompressionStream), [lokale Sprachdienste](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisVoice/localService) und der [WebMCP-Entwurf](https://webmachinelearning.github.io/webmcp/) mit der [Chrome-Dokumentation zur Registrierung](https://developer.chrome.com/docs/ai/webmcp/imperative-api).
+
+Die Lizenztexte einschließlich der lokalen Schriften **DM Sans** und **Source Serif 4** liegen unter [licenses](licenses/) und in der App unter **Hilfe → Lizenzen**. PDF.js wird gebündelt, sein Worker als klassisches Skript eingebettet. Die Gestaltung der Textschicht folgt der PDF.js-Schnittstelle. Die ZIP-Datei enthält die fertige Laufzeit. Den Testumfang und die Grenzen erläutert [PRUEFUNG.md](PRUEFUNG.md).
+
+Im Quellprojekt mit Node.js 24 und npm führen `npm ci` und `npm run build` den reproduzierbaren lokalen Build aus. Für `npm test` werden die passenden Playwright-Browser Chromium und WebKit benötigt. Die Tests erzeugen eigene Dateien, Browserprofile und einen zufälligen Port auf 127.0.0.1. Die Variable `DIST` kann auf die entpackte Ausgabe zeigen.
